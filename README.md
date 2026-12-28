@@ -18,7 +18,7 @@ I bridge the gap between academic research and industrial-grade software enginee
 
 * **🔭 Current Focus**: High-precision indoor positioning systems, real-time multi-sensor fusion (IMU + Piezoelectric), and 1D-CNN optimization for activity recognition.
 * **🎓 Education**: Master of Computer Science (Mysore University, India - GPA: 9/10) | B.Sc. in Computer Science (UCSY, Myanmar)
-* **🌍 Location**: Seoul, South Korea (Visa Status: E-7-1)
+* **🌍 Location**: Seoul, South Korea
 
 ---
 
@@ -70,6 +70,13 @@ I bridge the gap between academic research and industrial-grade software enginee
 
 #### 🇰🇷 Senior Machine Learning Engineer | Remantek Co., Ltd. (South Korea)
 *March 2026 - Present*
+* **Sensor Fusion & Positioning**: Designed and built an end-to-end real-time tracking system combining IMU and piezoelectric sensor fusion for indoor positioning.
+* **Real-time Pipelines**: Architected ingestion and feature engineering pipelines storing high-frequency sensor data in **TimescaleDB**.
+* **1D-CNN Deep Learning**: Deployed a 1D-CNN model to perform real-time human activity recognition.
+
+#### 🇰🇷 Independent AI/ML Consultant (Freelance) | Seoul, South Korea
+*Machine Learning & Computer Vision Engineer | May 2025- Feb 2026*
+
 * **Sensor Fusion & Positioning**: Designed and built an end-to-end real-time tracking system combining IMU and piezoelectric sensor fusion for indoor positioning.
 * **Real-time Pipelines**: Architected ingestion and feature engineering pipelines storing high-frequency sensor data in **TimescaleDB**.
 * **1D-CNN Deep Learning**: Deployed a 1D-CNN model to perform real-time human activity recognition.
