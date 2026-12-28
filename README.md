@@ -47,7 +47,7 @@ Senior Machine Learning Engineer with **6+ years of experience** progressing fro
 ### 💼 Experience
 
 - **🇰🇷 Senior Machine Learning Engineer — Remantek Co., Ltd.** *(Mar 2026 – Present)*  
-  Built real-time RTLS indoor positioning using IMU + piezoelectric sensor fusion, TimescaleDB ingestion pipelines, and 1D-CNN activity recognition.
+  Build real-time RTLS indoor positioning using IMU + piezoelectric sensor fusion, TimescaleDB ingestion pipelines, and 1D-CNN activity recognition.
 - **🇰🇷 Independent AI/ML Consultant (Freelance)** *(May 2025 – Feb 2026)*  
   Delivered PyTorch/OpenCV visual inspection pipelines and containerized low-latency Docker inference workflows.
 - **🇰🇷 AI Software Engineer — Smart Vision Tech** *(Feb 2025 – Apr 2025)*  
