@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Than Than Swe</h1>
 <p align="center">
-  <strong>Senior Machine Learning Engineer | Real-Time Sensor Fusion (RTLS) &amp; Computer Vision</strong><br/>
+  <strong>Senior Machine Learning Engineer | Senior AI/ML & Data Engineer | Data Analytics & BI | Production AI &amp; Computer Vision</strong><br/>
   Seoul, South Korea • 6+ Years in Production AI, Deep Learning &amp; Scalable Data Pipelines
 </p>
 
