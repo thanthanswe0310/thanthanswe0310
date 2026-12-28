@@ -96,8 +96,12 @@ TensorBoard training telemetry.** *
 * **Quality Control**: Created specialized frame zone and object classification algorithms to identify product defects.
 
 #### 🇰🇷 AI Researcher (Computer Vision) | Chung-Ang University (South Korea)
-*October 2023 - April 2024*
+*Jul 2023 - April 2024*
 * **Smart Construction**: Contributed to a NIPA & NIA-funded smart construction vision system, automating PPE, ladder, and scaffolding detection.
+
+#### 🇰🇷 Research Fellow  | Ubiquitous Computing & Security Lab, SeoulTech | Seoul, South Korea
+*Jan 2023 – Jun 2023*
+* **Researched and developed privacy-preserving collaborative anomaly detection models for security applications.
 
 #### 🇲🇲 Business Data Analyst (Data Mining) | KBZMS Insurance (Myanmar)
 *January 2021 - December 2022*
