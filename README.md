@@ -73,13 +73,22 @@ I bridge the gap between academic research and industrial-grade software enginee
 * **Sensor Fusion & Positioning**: Designed and built an end-to-end real-time tracking system combining IMU and piezoelectric sensor fusion for indoor positioning.
 * **Real-time Pipelines**: Architected ingestion and feature engineering pipelines storing high-frequency sensor data in **TimescaleDB**.
 * **1D-CNN Deep Learning**: Deployed a 1D-CNN model to perform real-time human activity recognition.
-
-#### 🇰🇷 Independent AI/ML Consultant (Freelance) | Seoul, South Korea
-*Machine Learning & Computer Vision Engineer | May 2025- Feb 2026*
-
 * **Sensor Fusion & Positioning**: Designed and built an end-to-end real-time tracking system combining IMU and piezoelectric sensor fusion for indoor positioning.
 * **Real-time Pipelines**: Architected ingestion and feature engineering pipelines storing high-frequency sensor data in **TimescaleDB**.
 * **1D-CNN Deep Learning**: Deployed a 1D-CNN model to perform real-time human activity recognition.
+
+#### 🇰🇷 Independent AI/ML Consultant (Freelance) | Seoul, South Korea
+*Machine Learning & Computer Vision Engineer | May 2025- Feb 2026*
+* **Designed and delivered end-to-end computer vision pipelines for automated visual inspection and real-time object
+recognition using PyTorch and OpenCV.** *
+* **Containerized and optimized deep learning inference workflows with Docker, improving runtime performance and
+deployment reproducibility.** *
+
+#### KR AI Software Engineer | Smart Vision Tech, Seoul (South Korea)
+*Feb 2025 - Apr 2025*
+* **Customized Faster R-CNN models for industrial gasket inspection, integrating custom grayscale input pipelines and
+TensorBoard training telemetry.** *
+* **Reduced training step latency and automated evaluation metric extraction into structured reporting pipelines.** *
 
 #### 🇰🇷 AI Software Engineer | Tricubics (South Korea)
 *May 2024 - January 2025*
